@@ -294,6 +294,13 @@ Table of contents
 
 ## Sentiment Analysis
 
+* [💬 RoIt-XMASA 💬](https://huggingface.co/datasets/avramandrei/RoIt-XMASA)
+>   Romanian and Italian review data for aspect-based sentiment analysis across books, movies and music.
+>   Includes 36,000 labeled reviews (18,000 Romanian) and 202,141 additional unlabeled reviews.
+
+[![arXiv](https://img.shields.io/badge/arXiv-2604.17134-f9f107.svg)](https://arxiv.org/abs/2604.17134)
+
+
 * [😊 RO_Sent 😊](https://huggingface.co/datasets/dumitrescustefan/ro_sent)
 >   A Romanian sentiment classification dataset based on product and movie reviews, distributed in the processed form used for Romanian Transformers experiments.
 * [📖 Senti_Lex 📖](https://huggingface.co/datasets/senti-lex/senti_lex)
@@ -398,6 +405,13 @@ Table of contents
 
 ## LLM Safety and Evaluation
 
+* [🧩 GMTW-Ro 🧩](https://github.com/AndreiBulzan/gmtw-hria)
+>   Romanian benchmark for instruction following, reasoning and constraint satisfaction in grounded task worlds.
+>   Includes 500 standard and 300 adversarial examples and a generation toolkit.
+
+[Paper](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1831918/full)
+
+
 * [🛡️ RoSafetyBench 🛡️](https://huggingface.co/datasets/rosafety-bench/rosafety-bench)
 >   A Romanian-language benchmark with 953 prompts for evaluating LLM safety, bias,
 >   hallucinations, over-refusal, jailbreak robustness, and Romanian-English consistency.
@@ -486,6 +500,11 @@ Table of contents
 
 ## Automatic Speech Recognition
 
+* [🎙️ Romanian TTS Single Speaker 🎙️](https://huggingface.co/datasets/eduardem/romanian-tts-single-speaker)
+>   Approximately 24,400 single-speaker Romanian audio-text records for speech synthesis and recognition.
+>   CC BY-SA 4.0 license.
+
+
 * [🗣️ USPDATRO 🗣️](https://zenodo.org/records/7898233)
 > Underrepresented Speech Dataset from Open Data. Duration of the dataset is 4h 18m 55s.
 > Distribution according to platforms: 83% of the content comes from YouTube, 12% from SoundCloud, and 5% from Vimeo
@@ -500,7 +519,23 @@ Table of contents
 
 ## Instruction Tuning and Tool Calling
 
+* [💬 Neurograf Romanian Instruct SFT 💬](https://huggingface.co/datasets/Neurograf/Romanian-Instruct-SFT)
+>   Approximately 149,224 synthetic Romanian conversations generated with GPT-OSS-120B using Romanian FineWeb2 seed texts.
+>   Intended for supervised instruction fine-tuning, including multi-turn conversations.
+
+[![arXiv](https://img.shields.io/badge/arXiv-2610.13134-f9f107.svg)](https://arxiv.org/abs/2610.13134)
+
+* [🛠️ Romanian Tool Calling 50K 🛠️](https://huggingface.co/datasets/stindardlogic/ro-tool-calling-50k)
+>   50,000 synthetic Romanian function-calling conversations, including local fiscal, legal,
+>   e-commerce and public administration scenarios. Apache 2.0 license.
+
+
 ## Multimodal NLP
+
+* [🎥 VSRo-200 🎥](https://github.com/vsro200/vsro200)
+>   Approximately 200 hours of Romanian podcast recordings for visual and audio-visual speech recognition.
+>   The repository provides instructions for reconstructing the dataset; consult source-media terms.
+
 
 * [🚗 RoD-TAL 🚗](https://github.com/vladman-25/RoD-TAL)
 >   A multimodal Romanian benchmark for driving-license exam reasoning, combining text, images, and legal references.
@@ -524,3 +559,10 @@ Table of contents
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-datasets-yellow)](https://huggingface.co/datasets/RoMathExam/RoMathExam)
 
 ## Miscellaneous
+
+* [🔗 RoRED — Romanian Relation Extraction Dataset 🔗](https://huggingface.co/datasets/andreidima/RoRED-v1)
+>   Approximately 117,000 training records for relation extraction, combining Romanian Wikipedia,
+>   translated FewRel samples and synthetic negative examples.
+
+[Paper](https://www.mdpi.com/2673-2688/7/6/225)
+
