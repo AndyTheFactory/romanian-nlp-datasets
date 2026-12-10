@@ -532,6 +532,24 @@ Table of contents
 
 ## Multimodal NLP
 
+* [🖼️ HoraVQA 🖼️](https://huggingface.co/datasets/OpenLLM-Ro/HoraVQA)
+>   Romanian visual question-answering dataset from the OpenLLM-Ro vision-language project.
+
+* [📄 Ro FinePDFs Eval 📄](https://huggingface.co/datasets/OpenLLM-Ro/ro_finepdfs_eval)
+>   Approximately 1,250 Romanian document-understanding and OCR evaluation examples.
+
+* [📑 Ro FinePDFs SFT 📑](https://huggingface.co/datasets/OpenLLM-Ro/ro_sft_finepdfs)
+>   Approximately 379,000 document-understanding training examples for Romanian vision-language models.
+
+* [🧠 Ro MMBench 🧠](https://huggingface.co/datasets/OpenLLM-Ro/ro_mmbench)
+>   Romanian adaptation of a multimodal reasoning benchmark.
+
+* [🔢 Ro PixMo Count 🔢](https://huggingface.co/datasets/OpenLLM-Ro/ro_sft_pixmo_count)
+>   Approximately 34,600 visual counting and instruction-tuning examples in Romanian.
+
+These five datasets accompany the OpenLLM-Ro paper [„Înțelegi românește?” A Recipe for Romanian Vision-Language Models](https://arxiv.org/abs/2605.31401).
+
+
 * [🎥 VSRo-200 🎥](https://github.com/vsro200/vsro200)
 >   Approximately 200 hours of Romanian podcast recordings for visual and audio-visual speech recognition.
 >   The repository provides instructions for reconstructing the dataset; consult source-media terms.
