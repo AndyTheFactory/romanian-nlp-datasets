@@ -29,6 +29,10 @@ Table of contents
    * [Spelling, Dictionaries and Gramatical Errors](#spelling-and-gramatical-errors)
    * [Automatic Speech Recognition (ASR)](#automatic-speech-recognition)
 
+   * [Instruction Tuning and Tool Calling](#instruction-tuning-and-tool-calling)
+   * [Multimodal NLP](#multimodal-nlp)
+   * [Mathematical Reasoning](#mathematical-reasoning)
+   * [Miscellaneous](#miscellaneous)
 <!--te-->
 
 ## Unlabeled text Corpora
@@ -406,11 +410,6 @@ Table of contents
 >   across 45 academic domains, provided with train, validation, and test splits.
 
 
-* [🧮 GSM8K RO 🧮](https://huggingface.co/datasets/BlackKakapo/gsm8k-ro)
->   This dataset is just the translation of the [gsm8k](https://huggingface.co/datasets/gsm8k) dataset.
->   GSM8K (Grade School Math 8K) is a dataset of 8.5K high quality linguistically diverse grade school math word problems.
->   There is no information on the quality of the translation
-
 * [💻 ROCODE 💻](https://huggingface.co/datasets/cosmadrian/rocode)
 >   RoCode, a competitive programming dataset, consisting of 2,642 problems written in Romanian,
 >  11k solutions in C, C++ and Python and comprehensive testing suites for each problem. The purpose of RoCode
@@ -449,21 +448,6 @@ Table of contents
 >   designed for evaluating and fine-tuning LLMs in educational contexts aligned with the national curriculum.
 
 [![ACL](https://img.shields.io/badge/ACL%20Anthology-ed1c24.svg)](https://aclanthology.org/2025.mrl-main.37/)
-
-* [🚗 RoD-TAL 🚗](https://github.com/vladman-25/RoD-TAL)
->   A multimodal Romanian benchmark for driving-license exam reasoning, combining text, images, and legal references.
->   Includes over 1,100 questions across tasks like QA, visual QA, and retrieval.
-
-[![ACL](https://img.shields.io/badge/ACL%20Anthology-ed1c24.svg)](https://aclanthology.org/2026.findings-eacl.295/)
-[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-datasets-yellow)](https://huggingface.co/datasets/unstpb-nlp/RoD-TAL)
-
-* [🧮 RoMathExam 🧮](https://github.com/badea-codrut-cti/proiect-ai-in-educatie)
->   A longitudinal dataset of Romanian math exams spanning 1895–2025, with over 10k problems and 600+ exam sets.
->   Supports educational AI, retrieval, and reasoning tasks with rare historical depth.
-
-[![arXiv](https://img.shields.io/badge/arXiv-2604.16392-f9f107.svg)](https://arxiv.org/abs/2604.16392)
-[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-datasets-yellow)](https://huggingface.co/datasets/RoMathExam/RoMathExam)
-
 
 * [🏆 Romanian Millionaire Questions 🏆](https://zenodo.org/records/21342994)
 >   Romanian question-answer data extracted from "Who Wants to Be a Millionaire?" videos,
@@ -513,3 +497,30 @@ Table of contents
 >   A Romanian multi-speaker audio-and-transcript dataset with approximately 247,000
 >   records for speech recognition and speech synthesis research. Research and educational
 >   use only; consult the dataset card for restrictions relating to the source audio.
+
+## Instruction Tuning and Tool Calling
+
+## Multimodal NLP
+
+* [🚗 RoD-TAL 🚗](https://github.com/vladman-25/RoD-TAL)
+>   A multimodal Romanian benchmark for driving-license exam reasoning, combining text, images, and legal references.
+>   Includes over 1,100 questions across tasks like QA, visual QA, and retrieval.
+
+[![ACL](https://img.shields.io/badge/ACL%20Anthology-ed1c24.svg)](https://aclanthology.org/2026.findings-eacl.295/)
+[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-datasets-yellow)](https://huggingface.co/datasets/unstpb-nlp/RoD-TAL)
+
+## Mathematical Reasoning
+
+* [🧮 GSM8K RO 🧮](https://huggingface.co/datasets/BlackKakapo/gsm8k-ro)
+>   This dataset is just the translation of the [gsm8k](https://huggingface.co/datasets/gsm8k) dataset.
+>   GSM8K (Grade School Math 8K) is a dataset of 8.5K high quality linguistically diverse grade school math word problems.
+>   There is no information on the quality of the translation
+
+* [🧮 RoMathExam 🧮](https://github.com/badea-codrut-cti/proiect-ai-in-educatie)
+>   A longitudinal dataset of Romanian math exams spanning 1895–2025, with over 10k problems and 600+ exam sets.
+>   Supports educational AI, retrieval, and reasoning tasks with rare historical depth.
+
+[![arXiv](https://img.shields.io/badge/arXiv-2604.16392-f9f107.svg)](https://arxiv.org/abs/2604.16392)
+[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-datasets-yellow)](https://huggingface.co/datasets/RoMathExam/RoMathExam)
+
+## Miscellaneous
