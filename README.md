@@ -37,6 +37,10 @@ Table of contents
 
 ## Unlabeled text Corpora
 
+* [📚 BabyBabelLM Romanian 📚](https://huggingface.co/datasets/BabyLM-community/babylm-ron)
+>   Romanian language-model pretraining corpus for research on sample-efficient language acquisition.
+
+
 
 * [❄️FuLG dataset ❄️](https://huggingface.co/datasets/faur-ai/fulg)
 >     The FuLG dataset is a comprehensive Romanian language corpus comprising
@@ -183,6 +187,10 @@ Table of contents
 
 ## Semantic Textual Similarity / Paraphrasing
 
+* [🔗 Same Topic Articles 🔗](https://huggingface.co/datasets/upb-nlp/same_topic_articles)
+>   Romanian articles grouped by topic for semantic similarity and related-document retrieval.
+
+
 * [🔗 RO-STS 🔗](https://huggingface.co/datasets/ro_sts)
 >   Semantic Textual Similarity dataset for the Romanian language
 >   RO-STS contains 8,628 sentence pairs with their similarity scores
@@ -276,7 +284,7 @@ Table of contents
 >   A multilingual Wikipedia-derived named entity recognition corpus with Romanian data and person, organization and location labels.
 * [🏛️ SiMoNERo 🏛️](https://github.com/UniversalDependencies/UD_Romanian-SiMoNERo)
 >   A Romanian medical treebank with 4,239 sentences from cardiology, diabetes and endocrinology, annotated for syntax and biomedical named entities.
-* [📜 HistNERo 📜]()
+* [📜 HistNERo 📜](https://huggingface.co/datasets/avramandrei/histnero)
 > The dataset contains 323k tokens of text, covering more than half of the 19th century
 > (i.e., 1817) until the late part of the 20th century (i.e., 1990).
 > The samples belong to one of the following four historical regions of Romania,
@@ -347,6 +355,10 @@ Table of contents
 
 ## Diacritics Restoration / Grammar Correction
 
+* [✏️ RoGEC Texts ✏️](https://huggingface.co/datasets/upb-nlp/gec-ro-texts)
+>   Romanian grammatical error correction data, with approximately 2.15 million records.
+
+
 * [✍️ Corpus for training and evaluating diacritics restoration systems ✍️](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-2607)
 >   Romanian text prepared for training and evaluating models that restore missing diacritics.
 * [✏️ RONACC ✏️](https://nextcloud.readerbench.com/index.php/s/9pwymesT5sycxoM)
@@ -357,6 +369,10 @@ Table of contents
 >   suitable for training and evaluating models that recover missing diacritics.
 
 ## Fake News / Clickbait / Satirical News
+
+* [📰 RO Fake News 📰](https://huggingface.co/datasets/upb-nlp/ro_fake_news)
+>   Romanian misinformation classification dataset with approximately 8,580 records.
+
 
 * [❌ Fakerom ❌](https://www.tagtog.com/fakerom/fakerom)
 >   A Romanian fake-news research dataset containing more than 14,000 news items for studying misinformation and news credibility.
@@ -564,6 +580,10 @@ These five datasets accompany the OpenLLM-Ro paper [„Înțelegi românește?�
 
 ## Mathematical Reasoning
 
+* [🧮 RoMath 🧮](https://huggingface.co/datasets/cosmadrian/romath)
+>   Romanian mathematical reasoning dataset and benchmark for evaluating mathematical problem solving.
+
+
 * [🧮 GSM8K RO 🧮](https://huggingface.co/datasets/BlackKakapo/gsm8k-ro)
 >   This dataset is just the translation of the [gsm8k](https://huggingface.co/datasets/gsm8k) dataset.
 >   GSM8K (Grade School Math 8K) is a dataset of 8.5K high quality linguistically diverse grade school math word problems.
@@ -577,6 +597,13 @@ These five datasets accompany the OpenLLM-Ro paper [„Înțelegi românește?�
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-datasets-yellow)](https://huggingface.co/datasets/RoMathExam/RoMathExam)
 
 ## Miscellaneous
+
+* [🗣️ Stance News RO 🗣️](https://huggingface.co/datasets/upb-nlp/stance-news-ro)
+>   Romanian news data for stance detection.
+
+* [🔎 Article to Search Query 🔎](https://huggingface.co/datasets/upb-nlp/article_to_search_query)
+>   Romanian article-to-query data for search query generation and retrieval research.
+
 
 * [🔗 RoRED — Romanian Relation Extraction Dataset 🔗](https://huggingface.co/datasets/andreidima/RoRED-v1)
 >   Approximately 117,000 training records for relation extraction, combining Romanian Wikipedia,
